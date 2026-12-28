@@ -1,0 +1,12 @@
+/key
+/pass
+*.jks
+*.keystore
+*.p12
+*.idsig
+*.apk
+!/MintPocket.apk
+/build/
+*.class
+local.properties
+.env
