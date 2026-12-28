@@ -1,8 +1,24 @@
+<div align="center">
+
 # MintPocket
 
-An offline Android ledger for everyday spending and personal loans in Indian rupees. See what you spent this month, who owes you money and how much you still owe.
+**Track spending, money you’ve lent and what you owe.**
 
-**[Download MintPocket 1.0 for Android](https://github.com/mohammadbharmal36-oss/MintPocket/raw/refs/heads/main/MintPocket.apk)** · Android 8.0+ · [SHA-256 checksum](SHA256SUMS)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0-08785E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mohammadbharmal36-oss/MintPocket/raw/refs/heads/main/MintPocket.apk)
+
+Android 8.0+ &nbsp; · &nbsp; Indian rupees (₹) &nbsp; · &nbsp; Works offline &nbsp; · &nbsp; No account
+
+[Install](#install) &nbsp; · &nbsp; [User guide](#using-the-ledger) &nbsp; · &nbsp; [Build from source](#build-a-development-apk) &nbsp; · &nbsp; [Verify download](SHA256SUMS)
+
+</div>
+
+## Inside MintPocket
+
+| Monthly overview | Add an expense | Track repayments |
+| :---: | :---: | :---: |
+| [![Dashboard showing ₹5,812 spent in December and two outstanding balances](docs/screenshots/overview.png)](docs/screenshots/overview.png) | [![Recording a ₹350 dinner under Food](docs/screenshots/entry.png)](docs/screenshots/entry.png) | [![A ₹600 repayment leaves ₹1,200 outstanding on a textbook loan](docs/screenshots/repayment.png)](docs/screenshots/repayment.png) |
+
+*Tap a screenshot to enlarge it. These are mobile browser captures of the app interface with fictional entries.*
 
 ## Install
 
