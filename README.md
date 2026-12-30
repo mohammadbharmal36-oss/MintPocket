@@ -2,6 +2,8 @@
 
 # MintPocket
 
+[![Checks](https://github.com/mohammadbharmal36-oss/MintPocket/actions/workflows/checks.yml/badge.svg)](https://github.com/mohammadbharmal36-oss/MintPocket/actions/workflows/checks.yml) · [Contributing](CONTRIBUTING.md)
+
 **Track spending, money you’ve lent and what you owe.**
 
 [![Download APK](https://img.shields.io/badge/Download_APK-v1.0-08785E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mohammadbharmal36-oss/MintPocket/raw/refs/heads/main/MintPocket.apk)
@@ -73,3 +75,16 @@ python smoke.py
 ```
 
 The test covers all three entry types, reload persistence, partial and full repayment, and layout width at 360 pixels. It uses browser local storage. Android installation and the native storage bridge still need device testing.
+
+
+## Data flow and verification
+
+```mermaid
+flowchart TD
+Form --> Validation --> Ledger
+Ledger --> Bridge[Android JS bridge]
+Bridge --> Preferences[Private SharedPreferences]
+Ledger --> Browser[Browser test storage]
+```
+
+Checks runs browser tests and builds a verified development APK. Download **MintPocket-dev** from a successful Actions run. Each clean runner creates a fresh signing key. Use a disposable emulator with synthetic entries. Uninstalling erases the ledger. For a versioned release, bump both manifest version fields, test upgrades with the original signing key, verify the signature and publish the signed APK with its SHA-256 digest. Never publish the development key.
