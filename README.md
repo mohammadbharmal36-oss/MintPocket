@@ -74,7 +74,7 @@ python -m playwright install chromium
 python smoke.py
 ```
 
-The test covers all three entry types, reload persistence, partial and full repayment, and layout width at 360 pixels. It uses browser local storage. Android installation and the native storage bridge still need device testing.
+The test covers all three entry types, reload persistence, partial and full repayment, and chart containment at 320, 360, and 390 pixels for every month length (including leap February). It uses browser local storage and simulates a failed native save to ensure the draft stays open and totals remain unchanged. Android installation and the actual native storage bridge still need device testing.
 
 
 ## Data flow and verification
